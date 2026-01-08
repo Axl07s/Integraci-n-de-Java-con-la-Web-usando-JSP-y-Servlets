@@ -1,0 +1,167 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 8 ene 2026, 5:42:13 p. m.
+    Author     : AXEL
+*/
+
+/* Reset básico y tipografía moderna */
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #0a0a0a; /* Fondo casi negro */
+    color: #e0e0e0; /* Texto gris claro para lectura */
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+}
+
+/* El contenedor principal (la "caja" del formulario) */
+.container {
+    background-color: #141414; /* Fondo gris muy oscuro */
+    padding: 30px;
+    border: 2px solid #ff0000; /* Borde ROJO intenso */
+    border-radius: 2px; /* Bordes un poco más cuadrados, estilo tech */
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.4); /* Resplandor rojo neón alrededor */
+    width: 100%;
+    max-width: 700px; /* Un poco más ancho */
+}
+
+/* Títulos */
+h2 {
+    color: #ff1a1a; /* Rojo brillante */
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 3px; /* Espaciado entre letras estilo cinemático */
+    margin-bottom: 25px;
+    text-shadow: 0 0 10px rgba(255, 0, 0, 0.7); /* Sombra de texto brillante */
+}
+
+/* Etiquetas de los inputs */
+label {
+    display: block;
+    margin-top: 15px;
+    color: #ff6666; /* Rojo más suave para no cansar la vista */
+    font-weight: bold;
+    font-size: 0.9em;
+    text-transform: uppercase;
+}
+
+/* Campos de texto y selectores */
+input[type="text"],
+input[type="email"],
+select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    background-color: #222; /* Fondo oscuro para inputs */
+    border: 1px solid #444; /* Borde gris sutil */
+    color: #fff; /* Texto blanco al escribir */
+    box-sizing: border-box; /* Asegura que el padding no rompa el ancho */
+    transition: all 0.3s ease;
+}
+
+/* Efecto al hacer clic en un input */
+input:focus, select:focus {
+    outline: none;
+    border-color: #ff0000; /* Borde se vuelve rojo */
+    box-shadow: 0 0 8px rgba(255, 0, 0, 0.8); /* Resplandor rojo interno */
+}
+
+/* Estilos generales de botones */
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: none;
+    transition: all 0.2s ease-in-out;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Botón Guardar (El principal, rojo intenso) */
+.btn-save {
+    background-color: #b30000; /* Rojo oscuro de base */
+    color: white;
+    border-bottom: 3px solid #800000; /* Efecto 3D de botón presionado */
+}
+
+.btn-save:hover {
+    background-color: #ff0000; /* Rojo brillante al pasar el mouse */
+    transform: translateY(-2px); /* Se levanta un poco */
+    box-shadow: 0 5px 15px rgba(255, 0, 0, 0.6); /* Sombra brillante hacia abajo */
+}
+
+.btn-save:active {
+    transform: translateY(1px); /* Efecto de presionar */
+    border-bottom: 1px solid #800000;
+}
+
+/* Botón Mostrar (Secundario, estilo "fantasma" rojo) */
+.btn-show {
+    background-color: transparent;
+    color: #ff3333;
+    border: 2px solid #ff3333;
+}
+
+.btn-show:hover {
+    background-color: #ff3333;
+    color: black; /* Texto negro para contraste máximo al pasar el mouse */
+    box-shadow: 0 0 15px #ff3333; /* Resplandor */
+}
+
+/* Estilos para la Tabla (listar.jsp) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+}
+
+th, td {
+    border: 1px solid #333;
+    padding: 15px;
+    text-align: left;
+}
+
+/* Cabecera de la tabla */
+th {
+    background-color: #000; /* Cabecera negra */
+    color: #ff0000; /* Texto rojo */
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Filas de la tabla */
+tr:nth-child(even) {
+    background-color: #222; /* Filas alternas más oscuras */
+}
+
+tr:hover {
+    background-color: rgba(255, 0, 0, 0.1); /* Leve tinte rojo al pasar el mouse por una fila */
+}
+
+/* Enlace "Volver" */
+a {
+    color: #ff6666;
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #ff0000;
+    text-shadow: 0 0 5px #ff0000;
+}
